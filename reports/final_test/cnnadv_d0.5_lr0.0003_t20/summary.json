@@ -1,0 +1,62 @@
+{
+  "run": "cnnadv_d0.5_lr0.0003_t20",
+  "evaluated_on": "TEST (final, run once)",
+  "samples": 7172,
+  "accuracy": 0.9923,
+  "macro_f1": 0.9922,
+  "weakest_5_by_recall": [
+    {
+      "letter": "D",
+      "recall": 0.8449,
+      "support": 245
+    },
+    {
+      "letter": "G",
+      "recall": 0.9598,
+      "support": 348
+    },
+    {
+      "letter": "C",
+      "recall": 0.9903,
+      "support": 310
+    },
+    {
+      "letter": "B",
+      "recall": 1.0,
+      "support": 432
+    },
+    {
+      "letter": "A",
+      "recall": 1.0,
+      "support": 331
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "D",
+      "predicted": "T",
+      "count": 20
+    },
+    {
+      "true": "D",
+      "predicted": "E",
+      "count": 18
+    },
+    {
+      "true": "G",
+      "predicted": "H",
+      "count": 14
+    },
+    {
+      "true": "C",
+      "predicted": "O",
+      "count": 3
+    }
+  ],
+  "data": "Kaggle sign_mnist_test.csv",
+  "selective_at_validation_threshold": {
+    "threshold": 0.9,
+    "coverage": 0.9826,
+    "accuracy_on_kept": 0.9949
+  }
+}

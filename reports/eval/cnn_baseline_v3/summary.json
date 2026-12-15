@@ -1,0 +1,67 @@
+{
+  "run_name": "cnn_baseline_v3",
+  "evaluated_on": "validation (NOT the test set)",
+  "samples": 4004,
+  "accuracy": 0.8162,
+  "macro_f1": 0.7781,
+  "weakest_5_by_recall": [
+    {
+      "letter": "U",
+      "recall": 0.0462,
+      "support": 65
+    },
+    {
+      "letter": "R",
+      "recall": 0.344,
+      "support": 125
+    },
+    {
+      "letter": "T",
+      "recall": 0.4792,
+      "support": 144
+    },
+    {
+      "letter": "M",
+      "recall": 0.5268,
+      "support": 205
+    },
+    {
+      "letter": "L",
+      "recall": 0.6106,
+      "support": 208
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "U",
+      "predicted": "R",
+      "count": 61
+    },
+    {
+      "true": "M",
+      "predicted": "A",
+      "count": 58
+    },
+    {
+      "true": "I",
+      "predicted": "Y",
+      "count": 44
+    },
+    {
+      "true": "T",
+      "predicted": "H",
+      "count": 44
+    },
+    {
+      "true": "L",
+      "predicted": "R",
+      "count": 41
+    }
+  ],
+  "latency": {
+    "median_ms": 12.42,
+    "p95_ms": 15.38,
+    "note": "model only, batch of 1, CPU; excludes MediaPipe and image decoding"
+  },
+  "errors": 736
+}

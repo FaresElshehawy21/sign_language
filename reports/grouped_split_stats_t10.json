@@ -1,0 +1,16 @@
+{
+  "threshold": 10.0,
+  "images": 27455,
+  "groups": 5772,
+  "largest_group": 94,
+  "singleton_groups": 2041,
+  "train": 23155,
+  "val": 4300,
+  "val_min_class": {
+    "C": 115
+  },
+  "val_max_class": {
+    "U": 258
+  },
+  "giant_group_warning": false
+}

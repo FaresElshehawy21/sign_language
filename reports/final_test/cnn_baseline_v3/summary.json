@@ -1,0 +1,62 @@
+{
+  "run": "cnn_baseline_v3",
+  "evaluated_on": "TEST (final, run once)",
+  "samples": 7172,
+  "accuracy": 0.8592,
+  "macro_f1": 0.852,
+  "weakest_5_by_recall": [
+    {
+      "letter": "N",
+      "recall": 0.6048,
+      "support": 291
+    },
+    {
+      "letter": "K",
+      "recall": 0.6707,
+      "support": 331
+    },
+    {
+      "letter": "T",
+      "recall": 0.6895,
+      "support": 248
+    },
+    {
+      "letter": "M",
+      "recall": 0.6954,
+      "support": 394
+    },
+    {
+      "letter": "S",
+      "recall": 0.7276,
+      "support": 246
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "M",
+      "predicted": "E",
+      "count": 82
+    },
+    {
+      "true": "I",
+      "predicted": "Y",
+      "count": 55
+    },
+    {
+      "true": "N",
+      "predicted": "A",
+      "count": 51
+    },
+    {
+      "true": "T",
+      "predicted": "X",
+      "count": 49
+    },
+    {
+      "true": "W",
+      "predicted": "V",
+      "count": 39
+    }
+  ],
+  "data": "Kaggle sign_mnist_test.csv"
+}

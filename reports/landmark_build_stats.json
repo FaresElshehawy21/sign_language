@@ -1,0 +1,338 @@
+{
+  "A": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1760
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 289
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 70
+    }
+  },
+  "B": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1787
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 338
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 28
+    }
+  },
+  "C": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1671
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 215
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 54
+    }
+  },
+  "D": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1968
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 330
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 67
+    }
+  },
+  "E": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1848
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 321
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 99
+    }
+  },
+  "F": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1993
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 375
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 397
+    }
+  },
+  "G": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1876
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 274
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 206
+    }
+  },
+  "H": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1966
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 327
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 59
+    }
+  },
+  "I": {
+    "train": {
+      "images": 2100,
+      "hand_found": 2024
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 279
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 45
+    }
+  },
+  "K": {
+    "train": {
+      "images": 2100,
+      "hand_found": 2033
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 338
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 278
+    }
+  },
+  "L": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1971
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 298
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 188
+    }
+  },
+  "M": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1222
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 269
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 77
+    }
+  },
+  "N": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1037
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 154
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 69
+    }
+  },
+  "O": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1951
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 130
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 125
+    }
+  },
+  "P": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1813
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 172
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 5
+    }
+  },
+  "Q": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1872
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 115
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 93
+    }
+  },
+  "R": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1962
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 318
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 207
+    }
+  },
+  "S": {
+    "train": {
+      "images": 2100,
+      "hand_found": 2013
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 283
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 231
+    }
+  },
+  "T": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1989
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 265
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 65
+    }
+  },
+  "U": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1944
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 354
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 128
+    }
+  },
+  "V": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1899
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 379
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 222
+    }
+  },
+  "W": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1895
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 277
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 186
+    }
+  },
+  "X": {
+    "train": {
+      "images": 2100,
+      "hand_found": 1849
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 224
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 33
+    }
+  },
+  "Y": {
+    "train": {
+      "images": 2100,
+      "hand_found": 2065
+    },
+    "val": {
+      "images": 400,
+      "hand_found": 322
+    },
+    "test": {
+      "images": 400,
+      "hand_found": 143
+    }
+  }
+}

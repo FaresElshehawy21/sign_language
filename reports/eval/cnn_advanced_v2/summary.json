@@ -1,0 +1,47 @@
+{
+  "run_name": "cnn_advanced_v2",
+  "evaluated_on": "validation (NOT the test set)",
+  "samples": 4048,
+  "accuracy": 0.9995,
+  "macro_f1": 0.9996,
+  "weakest_5_by_recall": [
+    {
+      "letter": "N",
+      "recall": 0.9894,
+      "support": 188
+    },
+    {
+      "letter": "A",
+      "recall": 1.0,
+      "support": 205
+    },
+    {
+      "letter": "C",
+      "recall": 1.0,
+      "support": 128
+    },
+    {
+      "letter": "B",
+      "recall": 1.0,
+      "support": 125
+    },
+    {
+      "letter": "E",
+      "recall": 1.0,
+      "support": 162
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "N",
+      "predicted": "A",
+      "count": 2
+    }
+  ],
+  "latency": {
+    "median_ms": 148.82,
+    "p95_ms": 177.71,
+    "note": "model only, batch of 1, CPU; excludes MediaPipe and image decoding"
+  },
+  "errors": 2
+}

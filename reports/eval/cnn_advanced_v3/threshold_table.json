@@ -1,0 +1,37 @@
+[
+  {
+    "threshold": 0.0,
+    "coverage": 1.0,
+    "accuracy_on_kept": 0.9595
+  },
+  {
+    "threshold": 0.5,
+    "coverage": 0.9908,
+    "accuracy_on_kept": 0.9645
+  },
+  {
+    "threshold": 0.7,
+    "coverage": 0.964,
+    "accuracy_on_kept": 0.9782
+  },
+  {
+    "threshold": 0.8,
+    "coverage": 0.954,
+    "accuracy_on_kept": 0.9861
+  },
+  {
+    "threshold": 0.9,
+    "coverage": 0.9368,
+    "accuracy_on_kept": 0.9939
+  },
+  {
+    "threshold": 0.95,
+    "coverage": 0.9196,
+    "accuracy_on_kept": 0.9957
+  },
+  {
+    "threshold": 0.99,
+    "coverage": 0.8896,
+    "accuracy_on_kept": 0.9964
+  }
+]

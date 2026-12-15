@@ -1,0 +1,13 @@
+{
+  "train_file": "train_grouped_t20.npz",
+  "val_file": "val_grouped_t20.npz",
+  "val_images": 4004,
+  "nearest_train_rms_percentiles": {
+    "p5": 20.96,
+    "p25": 24.26,
+    "p50": 27.65,
+    "p75": 31.84,
+    "p95": 39.22
+  },
+  "val_images_with_rms_below_5": 0
+}

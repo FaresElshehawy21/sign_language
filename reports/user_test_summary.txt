@@ -1,0 +1,36 @@
+Trials: 64, people: 1
+
+By condition:
+outcome     correct  wrong  not_confirmed  no_hand  trials  correct_rate
+condition                                                               
+backlit           6      1              1        0       8         0.750
+baseline          5      0              3        0       8         0.625
+cluttered         5      0              3        0       8         0.625
+dim               0      0              8        0       8         0.000
+far               0      0              8        0       8         0.000
+fast              0      0              8        0       8         0.000
+near              6      1              1        0       8         0.750
+other_hand        0      2              6        0       8         0.000
+
+By signer:
+outcome  correct  wrong  not_confirmed  no_hand  trials  correct_rate
+signer                                                               
+P00           22      4             38        0      64         0.344
+
+By true_letter:
+outcome      correct  wrong  not_confirmed  no_hand  trials  correct_rate
+true_letter                                                              
+A                  2      2              4        0       8          0.25
+C                  4      1              3        0       8          0.50
+L                  4      1              3        0       8          0.50
+M                  2      0              6        0       8          0.25
+N                  2      0              6        0       8          0.25
+R                  4      0              4        0       8          0.50
+U                  0      0              8        0       8          0.00
+W                  4      0              4        0       8          0.50
+
+Wrong answers (true letter, shown, count):
+true_letter  shown
+A            N        2
+C            Q        1
+L            P        1

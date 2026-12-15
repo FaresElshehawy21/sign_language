@@ -1,0 +1,67 @@
+{
+  "run_name": "cnnadv_d0.5_lr0.0003_t20",
+  "evaluated_on": "validation (NOT the test set)",
+  "samples": 4004,
+  "accuracy": 0.9693,
+  "macro_f1": 0.9728,
+  "weakest_5_by_recall": [
+    {
+      "letter": "D",
+      "recall": 0.7245,
+      "support": 265
+    },
+    {
+      "letter": "G",
+      "recall": 0.8784,
+      "support": 329
+    },
+    {
+      "letter": "H",
+      "recall": 0.962,
+      "support": 158
+    },
+    {
+      "letter": "L",
+      "recall": 0.9808,
+      "support": 208
+    },
+    {
+      "letter": "C",
+      "recall": 1.0,
+      "support": 230
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "D",
+      "predicted": "T",
+      "count": 42
+    },
+    {
+      "true": "G",
+      "predicted": "H",
+      "count": 38
+    },
+    {
+      "true": "D",
+      "predicted": "E",
+      "count": 22
+    },
+    {
+      "true": "D",
+      "predicted": "F",
+      "count": 9
+    },
+    {
+      "true": "H",
+      "predicted": "P",
+      "count": 6
+    }
+  ],
+  "latency": {
+    "median_ms": 103.32,
+    "p95_ms": 118.65,
+    "note": "model only, batch of 1, CPU; excludes MediaPipe and image decoding"
+  },
+  "errors": 123
+}

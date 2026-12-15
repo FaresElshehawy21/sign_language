@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+data/consented_recordings/
+mlruns/
+*.keras
+*.h5
+models/
+mlflow.db
+mlartifacts/
+data/monitoring/
+data/feedback/
+data/consented_recordings/

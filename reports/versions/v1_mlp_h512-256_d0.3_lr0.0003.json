@@ -1,0 +1,28 @@
+{
+  "model_name": "sign-landmark-mlp",
+  "version": 1,
+  "alias": "production",
+  "registered_utc": "2026-12-12T16:33Z",
+  "training_run": "mlp_h512-256_d0.3_lr0.0003",
+  "file": "models/mlp_h512-256_d0.3_lr0.0003.keras",
+  "sha256": "4c902ed4732501cd263923daeb6463471f8a90179222cd960c9ea3de59a2f5ce",
+  "threshold": 0.9,
+  "stabilizer": "5 of last 7 frames",
+  "data": "ASL Alphabet landmarks, block split (see reports/landmark_split_stats.json)",
+  "val": {
+    "accuracy": 0.9698,
+    "macro_f1": 0.9596
+  },
+  "test_blocks": {
+    "accuracy": 0.9655,
+    "macro_f1": 0.9619,
+    "hand_found_rate": 0.6712
+  },
+  "signer_independent_test": "see reports/recordings_eval/results.json (needs recordings)",
+  "known_limitations": [
+    "no signer IDs in either dataset",
+    "never trained on mirrored hands",
+    "hand detection fails on about a third of dataset images",
+    "needs good light and a hand at about 50 cm"
+  ]
+}

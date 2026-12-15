@@ -1,0 +1,24 @@
+run,model,split,val_acc,val_macro_f1,epochs,note
+cnn_advanced_v2,cnn_advanced,grouped,0.9995,0.9996,12,LEAKY SPLIT - do not quote
+cnn_advanced_v1,cnn_advanced,-,0.9983,0.9982,12,LEAKY SPLIT - do not quote
+cnnadv_d0.5_lr0.0003_t20,cnn_advanced,grouped_t20,0.9693,0.9728,25,
+cnnadv_d0.3_lr0.0003_t20,cnn_advanced,grouped_t20,0.9683,0.9673,20,
+cnn_advanced_v3,cnn_advanced,grouped_t20,0.9595,0.9574,24,
+cnnadv_d0.3_lr0.001_t20,cnn_advanced,grouped_t20,0.9595,0.9574,24,
+cnnadv_d0.5_lr0.001_t20,cnn_advanced,grouped_t20,0.9555,0.947,12,
+cnn_baseline_v1,cnn_baseline,-,1.0,1.0,30,LEAKY SPLIT - do not quote
+cnn_baseline_v2,cnn_baseline,grouped,1.0,1.0,30,LEAKY SPLIT - do not quote
+cnn_baseline_v3,cnn_baseline,grouped_t20,0.8162,0.7781,9,
+mlp_h512-256_d0.3_lr0.0003,landmark_mlp,grouped,0.9698,0.9596,17,
+mlp_h512-256_d0.5_lr0.001,landmark_mlp,grouped,0.9706,0.9589,20,
+mlp_h512-256_d0.3_lr0.001,landmark_mlp,grouped,0.9674,0.9561,10,
+mlp_h256-128_d0.3_lr0.0003,landmark_mlp,grouped,0.9671,0.9555,20,
+landmark_mlp_v1,landmark_mlp,-,0.9653,0.954,15,
+mlp_h256-128_d0.3_lr0.001,landmark_mlp,grouped,0.9653,0.954,15,
+mlp_h256-128_d0.5_lr0.001,landmark_mlp,grouped,0.966,0.9539,16,
+mlp_h512-256_d0.5_lr0.0003,landmark_mlp,grouped,0.9664,0.9535,21,
+mlp_h128-64_d0.3_lr0.0003,landmark_mlp,grouped,0.9663,0.9534,26,
+mlp_h128-64_d0.3_lr0.001,landmark_mlp,grouped,0.9668,0.9533,15,
+mlp_h256-128_d0.5_lr0.0003,landmark_mlp,grouped,0.9647,0.9524,26,
+mlp_h128-64_d0.5_lr0.001,landmark_mlp,grouped,0.9634,0.9515,33,
+mlp_h128-64_d0.5_lr0.0003,landmark_mlp,grouped,0.9631,0.9503,33,

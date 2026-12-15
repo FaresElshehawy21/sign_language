@@ -1,0 +1,13 @@
+{
+  "train_file": "train_grouped.npz",
+  "val_file": "val_grouped.npz",
+  "val_images": 4048,
+  "nearest_train_rms_percentiles": {
+    "p5": 5.36,
+    "p25": 6.64,
+    "p50": 8.31,
+    "p75": 10.64,
+    "p95": 15.39
+  },
+  "val_images_with_rms_below_5": 0
+}

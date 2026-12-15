@@ -1,0 +1,11 @@
+{
+  "val_images": 4119,
+  "nearest_train_rms_percentiles": {
+    "p5": 0.42,
+    "p25": 1.9,
+    "p50": 4.07,
+    "p75": 6.89,
+    "p95": 12.05
+  },
+  "val_images_with_rms_below_5": 2480
+}

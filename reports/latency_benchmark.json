@@ -1,0 +1,23 @@
+{
+  "note": "CPU only, single sample, warm-up excluded. Stand-in frame, not a live webcam.",
+  "mediapipe_extract_640x480": {
+    "median_ms": 9.38,
+    "p95_ms": 11.49
+  },
+  "image_preprocess_28x28": {
+    "median_ms": 0.36,
+    "p95_ms": 0.53
+  },
+  "models": {
+    "cnn_advanced_v3": {
+      "median_ms": 101.87,
+      "p95_ms": 119.72,
+      "pipeline_median_ms_estimate": 102.23
+    },
+    "landmark_mlp_v1": {
+      "median_ms": 0.2,
+      "p95_ms": 0.36,
+      "pipeline_median_ms_estimate": 9.58
+    }
+  }
+}

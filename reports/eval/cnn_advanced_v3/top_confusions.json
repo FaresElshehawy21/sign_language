@@ -1,0 +1,42 @@
+[
+  {
+    "true": "M",
+    "predicted": "N",
+    "count": 50
+  },
+  {
+    "true": "S",
+    "predicted": "N",
+    "count": 37
+  },
+  {
+    "true": "D",
+    "predicted": "O",
+    "count": 33
+  },
+  {
+    "true": "R",
+    "predicted": "U",
+    "count": 26
+  },
+  {
+    "true": "L",
+    "predicted": "R",
+    "count": 8
+  },
+  {
+    "true": "S",
+    "predicted": "A",
+    "count": 5
+  },
+  {
+    "true": "G",
+    "predicted": "H",
+    "count": 2
+  },
+  {
+    "true": "D",
+    "predicted": "K",
+    "count": 1
+  }
+]

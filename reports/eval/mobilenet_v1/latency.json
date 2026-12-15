@@ -1,0 +1,5 @@
+{
+  "median_ms": 319.3,
+  "p95_ms": 378.94,
+  "note": "model only, batch of 1, CPU; excludes MediaPipe and image decoding"
+}

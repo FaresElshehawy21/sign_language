@@ -1,0 +1,17 @@
+{
+  "letter": "A",
+  "first_files": [
+    "A1.jpg",
+    "A2.jpg",
+    "A3.jpg",
+    "A4.jpg",
+    "A5.jpg"
+  ],
+  "image_size": [
+    200,
+    200,
+    3
+  ],
+  "mean_abs_diff_consecutive": 2.3,
+  "mean_abs_diff_random_pairs": 31.69
+}

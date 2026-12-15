@@ -1,0 +1,52 @@
+[
+  {
+    "true": "N",
+    "predicted": "M",
+    "count": 58
+  },
+  {
+    "true": "M",
+    "predicted": "N",
+    "count": 41
+  },
+  {
+    "true": "Q",
+    "predicted": "P",
+    "count": 29
+  },
+  {
+    "true": "Y",
+    "predicted": "A",
+    "count": 24
+  },
+  {
+    "true": "U",
+    "predicted": "V",
+    "count": 20
+  },
+  {
+    "true": "H",
+    "predicted": "G",
+    "count": 13
+  },
+  {
+    "true": "R",
+    "predicted": "U",
+    "count": 12
+  },
+  {
+    "true": "M",
+    "predicted": "A",
+    "count": 11
+  },
+  {
+    "true": "D",
+    "predicted": "O",
+    "count": 9
+  },
+  {
+    "true": "U",
+    "predicted": "R",
+    "count": 8
+  }
+]

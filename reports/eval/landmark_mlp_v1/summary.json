@@ -1,0 +1,67 @@
+{
+  "run_name": "landmark_mlp_v1",
+  "evaluated_on": "validation (NOT the test set)",
+  "samples": 10611,
+  "accuracy": 0.9653,
+  "macro_f1": 0.954,
+  "weakest_5_by_recall": [
+    {
+      "letter": "N",
+      "recall": 0.5933,
+      "support": 150
+    },
+    {
+      "letter": "M",
+      "recall": 0.8575,
+      "support": 393
+    },
+    {
+      "letter": "Q",
+      "recall": 0.9185,
+      "support": 368
+    },
+    {
+      "letter": "U",
+      "recall": 0.9261,
+      "support": 501
+    },
+    {
+      "letter": "Y",
+      "recall": 0.9491,
+      "support": 511
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "N",
+      "predicted": "M",
+      "count": 58
+    },
+    {
+      "true": "M",
+      "predicted": "N",
+      "count": 41
+    },
+    {
+      "true": "Q",
+      "predicted": "P",
+      "count": 29
+    },
+    {
+      "true": "Y",
+      "predicted": "A",
+      "count": 24
+    },
+    {
+      "true": "U",
+      "predicted": "V",
+      "count": 20
+    }
+  ],
+  "latency": {
+    "median_ms": 3.84,
+    "p95_ms": 6.46,
+    "note": "model only, batch of 1, CPU; excludes MediaPipe and image decoding"
+  },
+  "errors": 368
+}

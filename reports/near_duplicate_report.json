@@ -1,0 +1,12 @@
+{
+  "test_images": 7172,
+  "nearest_train_rms_percentiles": {
+    "p1": 5.56,
+    "p5": 9.5,
+    "p25": 16.83,
+    "p50": 22.31,
+    "p75": 27.33,
+    "p95": 35.11
+  },
+  "test_images_with_rms_below_5.0": 53
+}

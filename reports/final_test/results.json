@@ -1,0 +1,259 @@
+[
+  {
+    "run": "mlp_h512-256_d0.3_lr0.0003",
+    "evaluated_on": "TEST (final, run once)",
+    "samples": 9021,
+    "accuracy": 0.9655,
+    "macro_f1": 0.9619,
+    "weakest_5_by_recall": [
+      {
+        "letter": "N",
+        "recall": 0.7876,
+        "support": 193
+      },
+      {
+        "letter": "X",
+        "recall": 0.8677,
+        "support": 393
+      },
+      {
+        "letter": "A",
+        "recall": 0.8921,
+        "support": 380
+      },
+      {
+        "letter": "R",
+        "recall": 0.9184,
+        "support": 380
+      },
+      {
+        "letter": "M",
+        "recall": 0.9375,
+        "support": 240
+      }
+    ],
+    "top_confusions": [
+      {
+        "true": "X",
+        "predicted": "U",
+        "count": 40
+      },
+      {
+        "true": "N",
+        "predicted": "M",
+        "count": 39
+      },
+      {
+        "true": "R",
+        "predicted": "U",
+        "count": 24
+      },
+      {
+        "true": "M",
+        "predicted": "N",
+        "count": 14
+      },
+      {
+        "true": "U",
+        "predicted": "R",
+        "count": 14
+      }
+    ],
+    "data": "ASL Alphabet test blocks (images with a hand found)",
+    "test_images_total": 13440,
+    "hand_found": 9021,
+    "hand_found_rate": 0.6712,
+    "selective_at_validation_threshold": {
+      "threshold": 0.9,
+      "coverage": 0.9323,
+      "accuracy_on_kept": 0.992
+    },
+    "end_to_end_correct_fraction": 0.648
+  },
+  {
+    "run": "cnnadv_d0.5_lr0.0003_t20",
+    "evaluated_on": "TEST (final, run once)",
+    "samples": 7172,
+    "accuracy": 0.9923,
+    "macro_f1": 0.9922,
+    "weakest_5_by_recall": [
+      {
+        "letter": "D",
+        "recall": 0.8449,
+        "support": 245
+      },
+      {
+        "letter": "G",
+        "recall": 0.9598,
+        "support": 348
+      },
+      {
+        "letter": "C",
+        "recall": 0.9903,
+        "support": 310
+      },
+      {
+        "letter": "B",
+        "recall": 1.0,
+        "support": 432
+      },
+      {
+        "letter": "A",
+        "recall": 1.0,
+        "support": 331
+      }
+    ],
+    "top_confusions": [
+      {
+        "true": "D",
+        "predicted": "T",
+        "count": 20
+      },
+      {
+        "true": "D",
+        "predicted": "E",
+        "count": 18
+      },
+      {
+        "true": "G",
+        "predicted": "H",
+        "count": 14
+      },
+      {
+        "true": "C",
+        "predicted": "O",
+        "count": 3
+      }
+    ],
+    "data": "Kaggle sign_mnist_test.csv",
+    "selective_at_validation_threshold": {
+      "threshold": 0.9,
+      "coverage": 0.9826,
+      "accuracy_on_kept": 0.9949
+    }
+  },
+  {
+    "run": "cnn_baseline_v3",
+    "evaluated_on": "TEST (final, run once)",
+    "samples": 7172,
+    "accuracy": 0.8592,
+    "macro_f1": 0.852,
+    "weakest_5_by_recall": [
+      {
+        "letter": "N",
+        "recall": 0.6048,
+        "support": 291
+      },
+      {
+        "letter": "K",
+        "recall": 0.6707,
+        "support": 331
+      },
+      {
+        "letter": "T",
+        "recall": 0.6895,
+        "support": 248
+      },
+      {
+        "letter": "M",
+        "recall": 0.6954,
+        "support": 394
+      },
+      {
+        "letter": "S",
+        "recall": 0.7276,
+        "support": 246
+      }
+    ],
+    "top_confusions": [
+      {
+        "true": "M",
+        "predicted": "E",
+        "count": 82
+      },
+      {
+        "true": "I",
+        "predicted": "Y",
+        "count": 55
+      },
+      {
+        "true": "N",
+        "predicted": "A",
+        "count": 51
+      },
+      {
+        "true": "T",
+        "predicted": "X",
+        "count": 49
+      },
+      {
+        "true": "W",
+        "predicted": "V",
+        "count": 39
+      }
+    ],
+    "data": "Kaggle sign_mnist_test.csv"
+  },
+  {
+    "run": "mobilenet_v1",
+    "evaluated_on": "TEST (final, run once)",
+    "samples": 7172,
+    "accuracy": 0.9749,
+    "macro_f1": 0.9745,
+    "weakest_5_by_recall": [
+      {
+        "letter": "S",
+        "recall": 0.8496,
+        "support": 246
+      },
+      {
+        "letter": "R",
+        "recall": 0.8542,
+        "support": 144
+      },
+      {
+        "letter": "N",
+        "recall": 0.8763,
+        "support": 291
+      },
+      {
+        "letter": "D",
+        "recall": 0.902,
+        "support": 245
+      },
+      {
+        "letter": "G",
+        "recall": 0.9282,
+        "support": 348
+      }
+    ],
+    "top_confusions": [
+      {
+        "true": "N",
+        "predicted": "M",
+        "count": 36
+      },
+      {
+        "true": "G",
+        "predicted": "H",
+        "count": 25
+      },
+      {
+        "true": "R",
+        "predicted": "K",
+        "count": 21
+      },
+      {
+        "true": "S",
+        "predicted": "M",
+        "count": 21
+      },
+      {
+        "true": "D",
+        "predicted": "E",
+        "count": 19
+      }
+    ],
+    "data": "Kaggle sign_mnist_test.csv"
+  }
+]

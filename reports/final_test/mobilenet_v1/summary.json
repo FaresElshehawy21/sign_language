@@ -1,0 +1,62 @@
+{
+  "run": "mobilenet_v1",
+  "evaluated_on": "TEST (final, run once)",
+  "samples": 7172,
+  "accuracy": 0.9749,
+  "macro_f1": 0.9745,
+  "weakest_5_by_recall": [
+    {
+      "letter": "S",
+      "recall": 0.8496,
+      "support": 246
+    },
+    {
+      "letter": "R",
+      "recall": 0.8542,
+      "support": 144
+    },
+    {
+      "letter": "N",
+      "recall": 0.8763,
+      "support": 291
+    },
+    {
+      "letter": "D",
+      "recall": 0.902,
+      "support": 245
+    },
+    {
+      "letter": "G",
+      "recall": 0.9282,
+      "support": 348
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "N",
+      "predicted": "M",
+      "count": 36
+    },
+    {
+      "true": "G",
+      "predicted": "H",
+      "count": 25
+    },
+    {
+      "true": "R",
+      "predicted": "K",
+      "count": 21
+    },
+    {
+      "true": "S",
+      "predicted": "M",
+      "count": 21
+    },
+    {
+      "true": "D",
+      "predicted": "E",
+      "count": 19
+    }
+  ],
+  "data": "Kaggle sign_mnist_test.csv"
+}

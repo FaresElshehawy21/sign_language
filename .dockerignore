@@ -1,0 +1,13 @@
+.venv
+__pycache__
+data
+mlruns
+mlartifacts
+mlflow.db
+notebooks
+reports/figures
+reports/eval
+reports/runs
+reports/final_test
+tests
+.git

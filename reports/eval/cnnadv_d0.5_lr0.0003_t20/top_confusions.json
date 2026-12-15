@@ -1,0 +1,37 @@
+[
+  {
+    "true": "D",
+    "predicted": "T",
+    "count": 42
+  },
+  {
+    "true": "G",
+    "predicted": "H",
+    "count": 38
+  },
+  {
+    "true": "D",
+    "predicted": "E",
+    "count": 22
+  },
+  {
+    "true": "D",
+    "predicted": "F",
+    "count": 9
+  },
+  {
+    "true": "H",
+    "predicted": "P",
+    "count": 6
+  },
+  {
+    "true": "L",
+    "predicted": "D",
+    "count": 4
+  },
+  {
+    "true": "G",
+    "predicted": "P",
+    "count": 2
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "run_name": "mobilenet_v1",
+  "evaluated_on": "validation (NOT the test set)",
+  "samples": 4004,
+  "accuracy": 0.9593,
+  "macro_f1": 0.9613,
+  "weakest_5_by_recall": [
+    {
+      "letter": "G",
+      "recall": 0.8359,
+      "support": 329
+    },
+    {
+      "letter": "N",
+      "recall": 0.843,
+      "support": 121
+    },
+    {
+      "letter": "D",
+      "recall": 0.8528,
+      "support": 265
+    },
+    {
+      "letter": "F",
+      "recall": 0.9071,
+      "support": 183
+    },
+    {
+      "letter": "S",
+      "recall": 0.9298,
+      "support": 228
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "G",
+      "predicted": "H",
+      "count": 54
+    },
+    {
+      "true": "N",
+      "predicted": "M",
+      "count": 19
+    },
+    {
+      "true": "D",
+      "predicted": "E",
+      "count": 18
+    },
+    {
+      "true": "S",
+      "predicted": "M",
+      "count": 12
+    },
+    {
+      "true": "D",
+      "predicted": "C",
+      "count": 10
+    }
+  ],
+  "latency": {
+    "median_ms": 319.3,
+    "p95_ms": 378.94,
+    "note": "model only, batch of 1, CPU; excludes MediaPipe and image decoding"
+  },
+  "errors": 163
+}

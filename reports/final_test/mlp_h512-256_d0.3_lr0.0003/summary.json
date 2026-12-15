@@ -1,0 +1,71 @@
+{
+  "run": "mlp_h512-256_d0.3_lr0.0003",
+  "evaluated_on": "TEST (final, run once)",
+  "samples": 9021,
+  "accuracy": 0.9655,
+  "macro_f1": 0.9619,
+  "weakest_5_by_recall": [
+    {
+      "letter": "N",
+      "recall": 0.7876,
+      "support": 193
+    },
+    {
+      "letter": "X",
+      "recall": 0.8677,
+      "support": 393
+    },
+    {
+      "letter": "A",
+      "recall": 0.8921,
+      "support": 380
+    },
+    {
+      "letter": "R",
+      "recall": 0.9184,
+      "support": 380
+    },
+    {
+      "letter": "M",
+      "recall": 0.9375,
+      "support": 240
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "X",
+      "predicted": "U",
+      "count": 40
+    },
+    {
+      "true": "N",
+      "predicted": "M",
+      "count": 39
+    },
+    {
+      "true": "R",
+      "predicted": "U",
+      "count": 24
+    },
+    {
+      "true": "M",
+      "predicted": "N",
+      "count": 14
+    },
+    {
+      "true": "U",
+      "predicted": "R",
+      "count": 14
+    }
+  ],
+  "data": "ASL Alphabet test blocks (images with a hand found)",
+  "test_images_total": 13440,
+  "hand_found": 9021,
+  "hand_found_rate": 0.6712,
+  "selective_at_validation_threshold": {
+    "threshold": 0.9,
+    "coverage": 0.9323,
+    "accuracy_on_kept": 0.992
+  },
+  "end_to_end_correct_fraction": 0.648
+}

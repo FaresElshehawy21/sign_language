@@ -1,0 +1,67 @@
+{
+  "run_name": "mlp_h512-256_d0.3_lr0.0003",
+  "evaluated_on": "validation (NOT the test set)",
+  "samples": 10611,
+  "accuracy": 0.9698,
+  "macro_f1": 0.9596,
+  "weakest_5_by_recall": [
+    {
+      "letter": "N",
+      "recall": 0.5667,
+      "support": 150
+    },
+    {
+      "letter": "M",
+      "recall": 0.9033,
+      "support": 393
+    },
+    {
+      "letter": "R",
+      "recall": 0.9259,
+      "support": 513
+    },
+    {
+      "letter": "U",
+      "recall": 0.9401,
+      "support": 501
+    },
+    {
+      "letter": "L",
+      "recall": 0.9566,
+      "support": 484
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "N",
+      "predicted": "M",
+      "count": 62
+    },
+    {
+      "true": "R",
+      "predicted": "U",
+      "count": 31
+    },
+    {
+      "true": "M",
+      "predicted": "N",
+      "count": 24
+    },
+    {
+      "true": "U",
+      "predicted": "V",
+      "count": 16
+    },
+    {
+      "true": "L",
+      "predicted": "T",
+      "count": 12
+    }
+  ],
+  "latency": {
+    "median_ms": 2.66,
+    "p95_ms": 4.01,
+    "note": "model only, batch of 1, CPU; excludes MediaPipe and image decoding"
+  },
+  "errors": 320
+}

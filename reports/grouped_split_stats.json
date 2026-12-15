@@ -1,0 +1,15 @@
+{
+  "images": 27455,
+  "groups": 14750,
+  "largest_group": 18,
+  "singleton_groups": 10105,
+  "train": 23407,
+  "val": 4048,
+  "val_min_class": {
+    "B": 125
+  },
+  "val_max_class": {
+    "R": 215
+  },
+  "giant_group_warning": false
+}

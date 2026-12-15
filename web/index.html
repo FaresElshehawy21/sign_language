@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign Language Recognition (24 ASL letters)</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true">SL</span>Sign Language Recognition</a>
+  <nav aria-label="Sections">
+    <a href="#demo">Demo</a><a href="#how">How it works</a><a href="#results">Results</a>
+    <a href="#letters-section">Letters</a><a href="#responsible">Privacy</a><a href="#team">Team</a>
+  </nav>
+  <a class="btn small" href="#demo">Try the demo</a>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <span class="mark big" aria-hidden="true">SL</span>
+    <h1>Sign Language Recognition</h1>
+    <p class="lead">Show a hand sign to your camera. The system reads one of 24 ASL fingerspelling letters, or tells you it is not sure.</p>
+    <p class="scope" role="note"><strong>Scope:</strong> 24 static ASL letters (A–Y, without J and Z). It is not a sign-language translator.</p>
+    <ul class="tech"><li>MediaPipe</li><li>TensorFlow</li><li>FastAPI</li><li>MLflow</li></ul>
+    <div class="cta"><a class="btn" href="#demo">Try the live demo</a><a class="btn ghost light" href="#results">See the results</a></div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="wrap">
+    <h2>Try it with your camera</h2>
+    <p class="sub">Bright light on your hand, a plain background, about 50 cm away. Hold each sign still for a second or two.</p>
+    <div class="grid2">
+      <div class="panel">
+        <div class="stage">
+          <video id="video" playsinline muted hidden></video>
+          <img id="preview" alt="Uploaded image preview" hidden>
+          <p id="placeholder" class="placeholder">Start the camera, or upload an image or a video.</p>
+        </div>
+        <div class="controls">
+          <button id="start" class="btn" type="button">Start camera</button>
+          <button id="stop" class="btn ghost" type="button" disabled>Stop</button>
+          <label class="btn ghost">Upload image <input id="imgfile" type="file" accept="image/*" hidden></label>
+          <label class="btn ghost">Upload video <input id="vidfile" type="file" accept="video/*" hidden></label>
+        </div>
+        <p class="note">Frames go to this server only to get a prediction and are never saved. The preview is mirrored for comfort; the image sent to the model is not.</p>
+      </div>
+      <div class="panel result">
+        <div id="letter" class="letter" aria-hidden="true">–</div>
+        <p id="status" class="status" role="status" aria-live="polite">Waiting…</p>
+        <div class="bar"><div id="barfill"></div></div>
+        <dl class="details">
+          <dt>Raw prediction</dt><dd id="raw">–</dd>
+          <dt>Confidence</dt><dd id="conf">–</dd>
+          <dt>Top 3</dt><dd id="top3">–</dd>
+          <dt>Hand</dt><dd id="hand">–</dd>
+          <dt>Votes</dt><dd id="votes">–</dd>
+          <dt>Server time</dt><dd id="srv">–</dd>
+          <dt>Round trip</dt><dd id="rtt">–</dd>
+        </dl>
+        <p id="error" class="error" role="alert" hidden></p>
+      </div>
+    </div>
+
+    <div class="panel feedback" id="feedback" aria-label="Feedback">
+      <h3>Was this answer right? (optional)</h3>
+      <p class="note">Feedback sends only letters, never an image or video. Nothing is sent unless you tick the box.</p>
+      <label><input type="checkbox" id="fb-consent"> I agree to send the letters of this answer (no image, no video).</label>
+      <div class="controls">
+        <button type="button" id="fb-yes" class="btn">Correct</button>
+        <select id="fb-letter" aria-label="The letter I actually showed"><option value="">I actually showed… (pick the letter)</option></select>
+        <button type="button" id="fb-no" class="btn ghost">Wrong</button>
+      </div>
+      <p id="fb-msg" class="note" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>Camera frame</h3><p>The page sends one frame at a time. The frame is never flipped.</p></li>
+      <li><h3>Hand landmarks</h3><p>MediaPipe finds 21 points on your hand. We center and scale them, so hand size and position do not matter.</p></li>
+      <li><h3>Neural network</h3><p>A small network turns the 63 landmark numbers into a letter and a confidence.</p></li>
+      <li><h3>Stable answer</h3><p>A letter is shown only when 5 of the last 7 frames agree, each with at least 90% confidence.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="results" id="results">
+  <div class="wrap split">
+    <div>
+      <h2>Honest results</h2>
+      <p>We report what we measured, including the weak spots. Our test sets contain no new signers, so they say little about people the model has never seen. Live results are much lower than the offline figures.</p>
+    </div>
+    <div class="stats">
+      <div><b>0.9655</b><span>accuracy on held-out test images where a hand was found</span></div>
+      <div><b>67.1%</b><span>of test images had a hand the detector could find</span></div>
+      <div><b>64.8%</b><span>of all test images classified correctly</span></div>
+      <div><b>22 of 64</b><span>informal live trials by one person confirmed the correct letter</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="responsible">
+  <div class="why-art"><p>It recognizes isolated letters. It does not understand sign language.</p></div>
+  <div class="why-list">
+    <h2>Built to be used carefully</h2>
+    <ul>
+      <li><strong>Not a translator.</strong> Only 24 static letters. J, Z, words and other sign languages are out.</li>
+      <li><strong>Your frames stay yours.</strong> Images are processed in memory and never saved. Logs hold numbers only.</li>
+      <li><strong>Consent first.</strong> Feedback and recordings need agreement; only letters or landmark numbers are kept.</li>
+      <li><strong>Known limits.</strong> In our trials the left hand, dim light, 100 cm distance and fast signing gave no confirmed letter.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="letters" id="letters-section">
+  <div class="wrap">
+    <h2>Supported letters</h2>
+    <p class="sub">The recognized letter lights up while you sign. J and Z need motion, so they are not included.</p>
+    <div id="letters" class="chips"></div>
+    <p id="model" class="note"></p>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="wrap">
+    <h2>Team</h2>
+    <p>Fares Ahmed, Abuallah Abaas and Ali Alaa. AI Platforms Projects, Alexandria National University.</p>
+  </div>
+</section>
+
+<footer>Student prototype. It can be wrong or give no answer.</footer>
+
+<script src="/static/app.js"></script>
+<script>
+// Lights up the chip of the recognized letter. Display only: nothing is sent anywhere.
+(function () {
+  const L = document.getElementById("letter"), G = document.getElementById("letters");
+  new MutationObserver(() => {
+    const t = L.textContent.trim();
+    G.querySelectorAll(".chip").forEach((c) => c.classList.toggle("on", c.textContent === t));
+  }).observe(L, { childList: true, characterData: true, subtree: true });
+})();
+</script>
+</body>
+</html>
