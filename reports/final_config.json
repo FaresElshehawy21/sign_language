@@ -1,0 +1,22 @@
+{
+  "landmark_mlp": {
+    "run": "mlp_h512-256_d0.3_lr0.0003",
+    "threshold": 0.9,
+    "target_not_reached": false,
+    "validation_row": {
+      "threshold": 0.9,
+      "coverage": 0.9475,
+      "accuracy_on_kept": 0.9905
+    }
+  },
+  "cnn_advanced": {
+    "run": "cnnadv_d0.5_lr0.0003_t20",
+    "threshold": 0.9,
+    "target_not_reached": false,
+    "validation_row": {
+      "threshold": 0.9,
+      "coverage": 0.9306,
+      "accuracy_on_kept": 0.9933
+    }
+  }
+}

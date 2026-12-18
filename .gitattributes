@@ -1,0 +1,2 @@
+*.keras binary
+*.cmd text eol=crlf
