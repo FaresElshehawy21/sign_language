@@ -27,3 +27,7 @@ docker run --rm -p 127.0.0.1:8000:8000 sign-language-api
 ```
 
 Open `http://127.0.0.1:8000/` after the server starts. Interactive API documentation is at `/docs`.
+
+## Project documents
+
+The [docs folder](docs/) contains the project report, presentation, teammate explanation, proposal, user guide, user-testing report, and live demo script.

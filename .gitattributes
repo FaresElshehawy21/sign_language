@@ -1,2 +1,4 @@
 *.keras binary
 *.cmd text eol=crlf
+*.pdf binary
+*.pptx binary

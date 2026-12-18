@@ -4,3 +4,4 @@
 data
 models/*.task
 reports/deployment_config.json
+docs/
